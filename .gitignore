@@ -33,3 +33,6 @@ desktop.ini
 # ===== Fallos de la máquina virtual y registros =====
 hs_err_pid*.log
 *.log
+
+db.restaurar
+bd.properties
