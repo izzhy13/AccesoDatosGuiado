@@ -34,5 +34,11 @@ desktop.ini
 hs_err_pid*.log
 *.log
 
-db.restaurar
+# contraseñas 
 bd.properties
+cine.properties
+rodadura.properties
+
+db.restaurar
+cine.restaurar
+rodadura.restaurar
